@@ -1,0 +1,44 @@
+{
+  "background_color": "#020617",
+  "categories": [
+    "productivity",
+    "lifestyle",
+    "health"
+  ],
+  "description": "健康、學習、體驗、守護人生四柱任務與獎勵輪盤，先做後玩，減少小說與遊戲時間。",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "maskable.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "id": "./index.html",
+  "lang": "zh-Hant",
+  "name": "任務輪盤 QuestRoulette",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "任務輪盤",
+  "start_url": "./index.html?source=pwa",
+  "theme_color": "#0f172a"
+}
