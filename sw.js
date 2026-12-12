@@ -4,7 +4,7 @@
    - In the downloadable PWA package the same file sits next to index.html,
      so it controls the whole app and provides full offline support.
    The app root is derived from this script's own path either way. */
-var CACHE_NAME = 'questroulette-pwa-v1.0.1';
+var CACHE_NAME = 'questroulette-pwa-v1.0.2';
 var IN_ASSETS = /\/assets\/sw\.js$/.test(self.location.pathname);
 var APP_ROOT = IN_ASSETS ? '../' : './';
 var ASSET_ROOT = IN_ASSETS ? './' : './';
@@ -38,6 +38,22 @@ self.addEventListener('fetch', function (event) {
   if (request.method !== 'GET') return;
   var url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+
+  if (url.pathname.endsWith('/daily-experience.json')) {
+    /* Network-first so daily info updates arrive, cache as offline fallback. */
+    event.respondWith(
+      fetch(request).then(function (response) {
+        if (response && response.ok) {
+          var copy = response.clone();
+          caches.open(CACHE_NAME).then(function (cache) { cache.put(APP_ROOT + 'daily-experience.json', copy); });
+        }
+        return response;
+      }).catch(function () {
+        return caches.match(APP_ROOT + 'daily-experience.json');
+      })
+    );
+    return;
+  }
 
   if (request.mode === 'navigate') {
     /* Network-first for the page so updates arrive, cache as offline fallback. */
