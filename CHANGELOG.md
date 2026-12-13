@@ -2,6 +2,11 @@
 
 每次修改都會增加版本號，並喺 GitHub 出 Release 講清楚改咗咩。
 
+## Ver. 1.0.12 — 2026-12-13
+- 永久事件記錄 eventLog（append-only、無上限）：完成任務／挑戰／固定／臨時、學習專注、金錢入帳／改金額／取消調整、兌換扣款逐筆保存；history 照舊最近 50 筆
+- 月度統計 statsMonthly 即時更新，設定頁今個月 vs 上個月比較同最近 12 個月；舊金錢記錄自動生成已有月份統計
+- 年度 Archive：明細匯出 archive-YYYY.json（下載或上載 Google Drive），carriedBalance 結餘快照驗證餘額不變先搬走明細，月度統計保留，校驗碼核對，可匯入唯讀查看，已封存年份禁止補入
+
 ## Ver. 1.0.11 — 2026-12-13
 - 清除舊 Ver. 1.0.2 遺留嘅香港活動欄位 experienceFavorites 同 experienceFeedCache：載入舊 DB／備份時自動刪走，之後儲存、匯出同 Google Drive 備份都唔再帶呢啲無用資料
 - GitHub repo 遺留檔案 daily-experience.json 已刪除
