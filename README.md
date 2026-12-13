@@ -67,5 +67,4 @@
 - `manifest.webmanifest`：PWA 安裝設定
 - `sw.js`：Service Worker，離線快取同自動更新
 - `icon.svg` / `maskable.svg`：App 圖示
-- `daily-experience.json`：舊版（Ver. 1.0.2）遺留檔案，現行版本唔再使用
 - `CHANGELOG.md`：版本歷史
