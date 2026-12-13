@@ -4,7 +4,7 @@
 
 **線上使用（PWA）：https://lckhad.github.io/questroulette/**
 
-目前版本：**Ver. 1.0.7**（每次修改都會增加版本號，並喺 GitHub 出 Release 講清楚改咗咩；版本歷史見 [CHANGELOG.md](CHANGELOG.md)）
+目前版本：**Ver. 1.0.8**（每次修改都會增加版本號，並喺 GitHub 出 Release 講清楚改咗咩；版本歷史見 [CHANGELOG.md](CHANGELOG.md)）
 
 ## 功能一覽
 
@@ -48,7 +48,8 @@
 - 每次儲存都會寫入後讀返驗證，成功先顯示「已儲存」，失敗顯示紅色「未儲存」
 - 可以連結一個本機 JSON 檔案（例如 `final_db.json`）即時自動同步；App 會記住檔案，入 App 時自動嘗試連接。Android Chrome 安全限制下，完全關閉後再開可能要撳一下授權，呢個係瀏覽器要求，唔係資料唔見咗
 - 換手機或者清除瀏覽器資料之前，記得喺 DB 頁下載 JSON 備份，再喺新裝置匯入
-- DB 頁有「備份去 Google Drive（手動）」：產生當日 `questroulette-日期.json`，經分享選單存入 Drive；唔支援分享就下載檔案再上載。備份係手動觸發，唔會自動每日備份
+- DB 頁有手動「備份去 Google Drive」：產生當日 `questroulette-日期.json`，經分享選單存入 Drive；唔支援分享就下載檔案再上載
+- **Google Drive 直接上載（Ver. 1.0.8 起）**：DB 頁「Google Drive 直接備份」區填入自己 Google Cloud OAuth Web client 嘅 Client ID，授權一次（權限只限 App 自己建立嘅檔案 `drive.file`）之後，撳掣直接上載去 Drive「QuestRoulette備份」資料夾，同一日再備份更新同一檔案；可以開每日自動備份，每日第一次開 App、今日未備份就自動上載一次（唔係一更新就備份），需要親手授權時會出橫額提示。設定步驟：Google Cloud 建立專案 → 啟用 Google Drive API → OAuth 同意畫面（外部，加入自己做測試使用者）→ 建立 OAuth 用戶端 ID（網頁應用程式）→ 已授權 JavaScript 來源加入 `https://lckhad.github.io` → 將 Client ID 貼入 DB 頁
 
 ## 安裝做 PWA（Android）
 1. 用 Android Chrome 開 https://lckhad.github.io/questroulette/
