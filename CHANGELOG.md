@@ -2,6 +2,10 @@
 
 每次修改都會增加版本號，並喺 GitHub 出 Release 講清楚改咗咩。
 
+## Ver. 1.0.11 — 2026-12-13
+- 清除舊 Ver. 1.0.2 遺留嘅香港活動欄位 experienceFavorites 同 experienceFeedCache：載入舊 DB／備份時自動刪走，之後儲存、匯出同 Google Drive 備份都唔再帶呢啲無用資料
+- GitHub repo 遺留檔案 daily-experience.json 已刪除
+
 ## Ver. 1.0.10 — 2026-12-13
 - 資安修復：匯入 JSON 儲存型 XSS 漏洞。所有數值欄位（XP、數量、金額、學習額度、機率、計時器等）匯入時強制轉數字＋範圍夾限，非數字用預設值；渲染層數值插值一律安全處理，文字欄位維持 escape
 - 匯入加 5MB 檔案大小上限同陣列長度上限，超限清楚提示拒絕
