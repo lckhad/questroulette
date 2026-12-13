@@ -2,6 +2,10 @@
 
 每次修改都會增加版本號，並喺 GitHub 出 Release 講清楚改咗咩。
 
+## Ver. 1.0.9 — 2026-12-13
+- Google OAuth Client ID 已設為 App 預設值，DB 頁 Drive 備份區自動預填，唔使自己貼，授權一次即可直接上載
+- Client ID 輸入欄保留，可改用其他 Client ID；清空再儲存回復預設
+
 ## Ver. 1.0.8 — 2026-12-13
 - 加入 Google Drive 直接上載備份：DB 頁新增「Google Drive 直接備份」區（Client ID 輸入、直接備份掣、每日自動備份開關、上次備份顯示）
 - 授權用 Google Identity Services，權限只限 drive.file（只存取 App 自己建立嘅檔案）
