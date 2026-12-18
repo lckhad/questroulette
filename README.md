@@ -4,7 +4,7 @@
 
 **線上使用（PWA）：https://lckhad.github.io/questroulette/**
 
-目前版本：**Ver. 1.1.1**（每次修改都會增加版本號，並喺 GitHub 出 Release 講清楚改咗咩；版本歷史見 [CHANGELOG.md](CHANGELOG.md)）
+目前版本：**Ver. 1.1.2**（每次修改都會增加版本號，並喺 GitHub 出 Release 講清楚改咗咩；版本歷史見 [CHANGELOG.md](CHANGELOG.md)）
 
 ## 功能一覽
 
