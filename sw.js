@@ -4,7 +4,7 @@
    - In the downloadable PWA package the same file sits next to index.html,
      so it controls the whole app and provides full offline support.
    The app root is derived from this script's own path either way. */
-var CACHE_NAME = 'questroulette-pwa-v1.1.2';
+var CACHE_NAME = 'questroulette-pwa-v1.1.3';
 var IN_ASSETS = /\/assets\/sw\.js$/.test(self.location.pathname);
 var APP_ROOT = IN_ASSETS ? '../' : './';
 var ASSET_ROOT = IN_ASSETS ? './' : './';
